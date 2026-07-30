@@ -1,0 +1,14 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.github.langqin.villagertrade.mixin",
+    "compatibilityLevel": "JAVA_8",
+    "refmap": "villager-infinite-trade-refmap.json",
+    "server": [
+        "TradeOfferMixin",
+        "MerchantMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

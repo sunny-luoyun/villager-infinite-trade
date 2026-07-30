@@ -1,0 +1,20 @@
+{
+    "schemaVersion": 1,
+    "id": "villager-infinite-trade",
+    "version": "${version}",
+    "name": "Villager Infinite Trade",
+    "description": "村民交易次数不增加，无限交易",
+    "authors": ["langqin"],
+    "contact": {},
+    "license": "MIT",
+    "environment": "server",
+    "entrypoints": {
+        "main": ["com.github.langqin.villagertrade.VillagerTradeMod"]
+    },
+    "mixins": ["villager-infinite-trade.mixins.json"],
+    "depends": {
+        "fabricloader": ">=0.11.0",
+        "fabric": "*",
+        "minecraft": "1.16.4"
+    }
+}
